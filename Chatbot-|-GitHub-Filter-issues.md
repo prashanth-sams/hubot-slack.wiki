@@ -1,8 +1,8 @@
 ### List all the closed issues
 
-- with `username` and `label` input
+- with `assignee_username` and `label` input
 
 ```
-hubot closed github-username label
+hubot closed assignee-username label
 (i.e., sams closed prashanth-sams chatbot)
 ```
